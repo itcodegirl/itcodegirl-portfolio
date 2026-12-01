@@ -100,6 +100,26 @@ try {
 		assert(await run("document.querySelector('#my-role').textContent.includes('AI-Assisted')"), "service link missed the founder workflow");
 		assert(await run("Boolean(document.querySelector('#verify-90 a[href*=\"codeherway.com\"]'))"), "missing public proof link");
 		assert(await run("['Vera','flashcards','notes','glossary','cheat sheets','build projects','coding challenge','Practice Lab'].every(term => document.querySelector('#learner-journey').textContent.includes(term))"), "missing learner journey capability");
+		const caseLinks = await run(`[...document.querySelectorAll('#related-case-studies a')].map(a => a.pathname)`);
+		await go("/work/");
+		const directoryLinks = await run(`[...document.querySelectorAll('[aria-labelledby="codeherway-studies"] a.work-card')].map(a => a.pathname)`);
+		const newRoutes = [
+			"/work/codeherway-fresh-save/",
+			"/work/codeherway-agent-recovery/",
+			"/work/codeherway-practice-kit-delivery/",
+			"/work/codeherway-curriculum-coverage/",
+		];
+		assert.deepEqual(directoryLinks, newRoutes, "new case studies should be discoverable in the Work directory");
+		for (const route of newRoutes) {
+			assert(caseLinks.includes(route), `CodeHerWay overview should link to ${route}`);
+			await go(route);
+			assert(await run("document.documentElement.scrollWidth <= innerWidth"), `${width}px overflow at ${route}`);
+			assert(await run("Boolean(document.querySelector('h1#case-title'))"), `missing case title at ${route}`);
+			assert.equal(await run("document.querySelectorAll('#evidence-snapshot article').length"), 3);
+			await call("Input.dispatchKeyEvent", { type:"rawKeyDown", key:"Tab", code:"Tab", windowsVirtualKeyCode:9 });
+			await call("Input.dispatchKeyEvent", { type:"keyUp", key:"Tab", code:"Tab", windowsVirtualKeyCode:9 });
+			assert.equal(await run("document.activeElement.className"), "skip-link", `skip link should be first at ${route}`);
+		}
 		console.log("PASS " + width + "px, reduced motion " + (reduced ? "on" : "off"));
 	}
 } finally {

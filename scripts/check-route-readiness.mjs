@@ -18,6 +18,10 @@ const pages = [
 	{ file: 'work/codeherway-html-quiz/index.html', canonical: 'https://itcodegirl.com/work/codeherway-html-quiz/', type: 'case-study' },
 	{ file: 'work/codeherway-analytics-pilot/index.html', canonical: 'https://itcodegirl.com/work/codeherway-analytics-pilot/', type: 'case-study' },
 	{ file: 'work/codeherway-ai-interface-lab-release/index.html', canonical: 'https://itcodegirl.com/work/codeherway-ai-interface-lab-release/', type: 'case-study' },
+	{ file: 'work/codeherway-fresh-save/index.html', canonical: 'https://itcodegirl.com/work/codeherway-fresh-save/', type: 'case-study' },
+	{ file: 'work/codeherway-agent-recovery/index.html', canonical: 'https://itcodegirl.com/work/codeherway-agent-recovery/', type: 'case-study' },
+	{ file: 'work/codeherway-practice-kit-delivery/index.html', canonical: 'https://itcodegirl.com/work/codeherway-practice-kit-delivery/', type: 'case-study' },
+	{ file: 'work/codeherway-curriculum-coverage/index.html', canonical: 'https://itcodegirl.com/work/codeherway-curriculum-coverage/', type: 'case-study' },
 	{ file: 'work/study-journal/index.html', canonical: 'https://itcodegirl.com/work/study-journal/', type: 'case-study' },
 	{ file: 'work/cinova/index.html', canonical: 'https://itcodegirl.com/work/cinova/', type: 'case-study' },
 ];
@@ -121,7 +125,7 @@ function checkHome(html) {
 }
 
 function checkWorkIndex(html) {
-	['/work/codeherway/', '/work/codeherway-learner-trust/', '/work/ceo-os/', '/work/aura-weather/', '/work/study-journal/', '/work/cinova/'].forEach((href) => {
+	['/work/codeherway/', '/work/codeherway-learner-trust/', '/work/ceo-os/', '/work/aura-weather/', '/work/study-journal/', '/work/cinova/', '/work/codeherway-fresh-save/', '/work/codeherway-agent-recovery/', '/work/codeherway-practice-kit-delivery/', '/work/codeherway-curriculum-coverage/'].forEach((href) => {
 		assert(html.includes(`href="${href}"`), `work/index.html should link to ${href}.`);
 	});
 

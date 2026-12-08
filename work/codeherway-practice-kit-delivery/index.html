@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="A corrected Git and pull request practice kit showed why a passing source check does not verify the ZIP a learner downloads.">
+    <meta name="author" content="Jenna Zawaski">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://itcodegirl.com/work/codeherway-practice-kit-delivery/">
+    <meta name="theme-color" content="#f7f3ea">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Fixing the source wasn’t the same as fixing the download | Jenna Zawaski">
+    <meta property="og:description" content="A corrected Git and pull request practice kit showed why a passing source check does not verify the ZIP a learner downloads.">
+    <meta property="og:url" content="https://itcodegirl.com/work/codeherway-practice-kit-delivery/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Fixing the source wasn’t the same as fixing the download | Jenna Zawaski">
+    <meta name="twitter:description" content="A corrected Git and pull request practice kit showed why a passing source check does not verify the ZIP a learner downloads.">
+    <title>Fixing the source wasn’t the same as fixing the download | Jenna Zawaski</title>
+    <link rel="preload" href="/assets/fonts/inter-latin-300-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/playfair-display-latin-600-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/work/work.css">
+    <link rel="stylesheet" href="/css/editorial-pages.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://itcodegirl.com/"}, {"@type": "ListItem", "position": 2, "name": "Case Studies", "item": "https://itcodegirl.com/work/"}, {"@type": "ListItem", "position": 3, "name": "Fixing the source wasn’t the same as fixing the download", "item": "https://itcodegirl.com/work/codeherway-practice-kit-delivery/"}]}, {"@type": "CreativeWork", "name": "Fixing the source wasn’t the same as fixing the download", "url": "https://itcodegirl.com/work/codeherway-practice-kit-delivery/", "description": "A corrected Git and pull request practice kit showed why a passing source check does not verify the ZIP a learner downloads.", "dateModified": "2026-11-30", "creator": {"@type": "Person", "name": "Jenna Zawaski"}}]}</script>
+</head>
+<body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+
+	<header class="site-header nav-show">
+		<div class="nav-inner">
+			<a class="logo" href="/" aria-label="ItCodeGirl home">
+				<img src="/assets/images/itcodegirl-logo.webp" alt="" width="118" height="46" loading="eager" decoding="async">
+			</a>
+			<nav class="nav" aria-label="Primary navigation">
+				<a href="/work/" class="nav-active">Work</a>
+				<a href="/#skills">Skills</a>
+				<a href="/#about">About</a>
+				<a href="/#contact">Contact</a>
+				<a href="/assets/JennaZawaski-Resume.pdf" class="nav-resume" download aria-label="Download Jenna Zawaski resume PDF">Resume</a>
+			</nav>
+		</div>
+	</header>
+
+    <main id="main-content" class="work-main case-page case-page--learning" tabindex="-1">
+        <section class="case-hero" aria-labelledby="case-title">
+            <div>
+                <a class="back-link" href="/work/codeherway/">Back to CodeHerWay overview</a>
+                <p class="case-eyebrow">CodeHerWay / Artifact delivery</p>
+                <h1 id="case-title">Fixing the source wasn’t the same as fixing the download</h1>
+                <p class="case-summary">The Git and pull request practice kit asked learners to work from a small collection of project records. Its guide told them to find information in the wrong file. We corrected the guide in source, but learners would still get the older ZIP until the download was updated separately.</p>
+                <ul class="case-proof-strip" aria-label="Case study evidence points">
+                    <li>Source correction merged</li>
+                    <li>Regression test for file-to-guide accuracy</li>
+                    <li>Learner download not verified</li>
+                </ul>
+                <div class="case-links" role="group" aria-label="Project links">
+                    <a class="case-link case-link--primary" href="/work/codeherway/">Platform overview</a>
+                    <a class="case-link case-link--jump" href="#evidence-snapshot">Evidence snapshot <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+            <dl class="case-meta-list" aria-label="Project summary">
+                <div><dt>Project</dt><dd>CodeHerWay · Git and pull request practice kit</dd></div>
+                <div><dt>My role</dt><dd>Founder and learning-product lead. The AI-assisted curriculum team traced the mismatch, corrected the guide and added a regression test.</dd></div>
+                <div><dt>Status at the checkpoint</dt><dd>Source correction merged. A signed-in download of the corrected kit was not verified at this checkpoint.</dd></div>
+                <div><dt>Code access</dt><dd>The source and verification records are private. This page summarizes the results without linking to restricted material.</dd></div>
+                <div><dt>Evidence reviewed</dt><dd><time datetime="2026-11-30">November 30, 2026</time></dd></div>
+            </dl>
+        </section>
+        <section class="case-content" aria-label="Case study details">
+            <div class="case-section evidence-snapshot" id="evidence-snapshot">
+                <h2>Evidence Snapshot</h2>
+                <div class="evidence-snapshot-grid">
+                    <article class="evidence-snapshot-item">
+                        <h3>The mismatch</h3>
+                        <p>The issue listed acceptance criteria. The pull request named the file to change, and the contribution guide gave the test command. The summary table had pointed learners to the issue for all three.</p>
+                    </article>
+                    <article class="evidence-snapshot-item">
+                        <h3>Source proof</h3>
+                        <p>The team corrected the table and added a test that ties its claims to the packet files. The old table failed the test, the corrected one passed, and the hosted content check passed.</p>
+                    </article>
+                    <article class="evidence-snapshot-item">
+                        <h3>Delivery gap</h3>
+                        <p>At the checkpoint, the site still pointed to the prior ZIP. The lesson kept its guidance to trust the packet files so learners with old copies could continue.</p>
+                    </article>
+                </div>
+            </div>
+            <div class="case-section">
+                <h2>Problem and Users</h2>
+                <div><p>The exercise teaches beginners to read the same kinds of records they will see when contributing to a project. An inaccurate summary makes them look in the wrong place and can make a solvable task feel incomplete.</p></div>
+            </div>
+            <div class="case-section">
+                <h2>Engineering Decisions</h2>
+                <div><p>Treat the curriculum source, the versioned ZIP and the learner’s download as three separate checks. The source test catches a mismatch in the guide; a checksum can show that a freshly downloaded ZIP matches the approved build.</p></div>
+            </div>
+            <div class="case-section">
+                <h2>Accessibility Considerations</h2>
+                <div><p>Keeping directions next to the exercise helps learners who already have an older copy. No keyboard or assistive-technology check of the download flow was recorded for this change.</p></div>
+            </div>
+            <div class="case-section">
+                <h2>Performance Considerations</h2>
+                <div><p>The change was a documentation correction and content test. No download-speed or bandwidth claim was measured.</p></div>
+            </div>
+            <div class="case-section">
+                <h2>Current Status and Limits</h2>
+                <div><p>The corrected packet source merged. A candidate archive was built, but a matching signed-in learner download was not verified. No improvement in learner outcomes is claimed.</p></div>
+            </div>
+            <div class="case-section">
+                <h2>What I Would Improve Next</h2>
+                <div><p>Rebuild the archive from the merged source and verify the exact bytes after downloading it through the signed-in learner flow. Keep the warning until the new download is confirmed.</p></div>
+            </div>
+        </section>
+        <nav class="case-study-nav" aria-label="More case studies">
+            <a href="/work/codeherway/#related-case-studies" class="case-study-nav-link">
+                <span>More from CodeHerWay</span>
+                <strong>Related case studies</strong>
+            </a>
+            <a href="/work/#codeherway-studies" class="case-study-nav-link">
+                <span>All case studies</span>
+                <strong>Return to work index</strong>
+            </a>
+        </nav>
+    </main>
+	<footer class="site-footer">
+		<div class="footer-inner">
+			<p class="footer-copy">© 2026 Jenna Zawaski</p>
+			<nav class="footer-links" aria-label="Footer navigation">
+				<a href="/work/">Work</a>
+				<a href="/notes/">Notes</a>
+				<a href="https://github.com/itcodegirl" target="_blank" rel="noopener noreferrer">GitHub</a>
+				<a href="https://www.linkedin.com/in/jennazawaski" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+				<a href="/assets/JennaZawaski-Resume.pdf" download>Resume</a>
+			</nav>
+		</div>
+	</footer>
+</body>
+
+</html>
